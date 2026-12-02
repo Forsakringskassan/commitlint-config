@@ -68,8 +68,8 @@
     "extends": "@forsakringskassan/semantic-release-config"
   },
   "dependencies": {
-    "@commitlint/cli": "21.2.4",
-    "@commitlint/config-conventional": "21.2.4",
+    "@commitlint/cli": "21.3.0",
+    "@commitlint/config-conventional": "21.3.0",
     "conventional-commits-filter": "6.0.1",
     "conventional-commits-parser": "7.1.4",
     "is-ci": "^4.0.0",
@@ -77,9 +77,9 @@
     "nano-spawn": "3.0.0"
   },
   "devDependencies": {
-    "@commitlint/format": "21.2.3",
-    "@commitlint/lint": "21.2.4",
-    "@commitlint/load": "21.2.4",
+    "@commitlint/format": "21.3.0",
+    "@commitlint/lint": "21.3.0",
+    "@commitlint/load": "21.3.0",
     "@forsakringskassan/eslint-config": "15.14.4",
     "@forsakringskassan/eslint-config-cli": "15.14.0",
     "@forsakringskassan/eslint-config-typescript": "15.14.0",
