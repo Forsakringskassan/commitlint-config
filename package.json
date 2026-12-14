@@ -87,7 +87,7 @@
     "@forsakringskassan/eslint-config-vitest": "15.14.12",
     "@forsakringskassan/prettier-config": "3.7.17",
     "@html-validate/release-scripts": "7.8.0",
-    "@tsconfig/node22": "22.0.7",
+    "@tsconfig/node22": "22.0.8",
     "@tsconfig/strictest": "2.0.9",
     "@types/is-ci": "3.0.4",
     "@types/node": "22.20.8",
