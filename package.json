@@ -95,7 +95,7 @@
     "conventional-changelog-conventionalcommits": "10.4.3",
     "esbuild": "0.28.2",
     "memfs": "4.80.1",
-    "npm-pkg-lint": "5.6.14",
+    "npm-pkg-lint": "5.6.15",
     "npm-run-all2": "9.1.0",
     "rimraf": "6.1.6",
     "simple-git-hooks": "2.14.0",
